@@ -13,6 +13,7 @@ import {
   Users,
 } from "lucide-react";
 import { motion } from "framer-motion";
+import { siteConfig } from "@/config/site";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -73,7 +74,7 @@ export default function HeroSection() {
               ফ্রি কাউন্সেলিং
               <ArrowUpRight size={19} className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
             </a>
-            <a href="https://wa.me/8801782064876" target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center justify-center gap-3 rounded-2xl border border-[#C9D9E8] bg-white px-7 py-4 font-bold text-[#102A43] shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#1D5D8F] hover:bg-[#F1F7FC]">
+            <a href={siteConfig.contact.whatsapp} target="_blank" rel="noreferrer" className="inline-flex min-h-14 items-center justify-center gap-3 rounded-2xl border border-[#C9D9E8] bg-white px-7 py-4 font-bold text-[#102A43] shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#1D5D8F] hover:bg-[#F1F7FC]">
               <MessageCircle size={19} className="text-[#20A464]" />
               WhatsApp এ যোগাযোগ
             </a>
