@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Hind_Siliguri, Inter } from "next/font/google";
 import "./globals.css";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { FloatingWhatsApp } from "@/components/floating-whatsapp";
 
 import { siteConfig } from "@/config/site";
 
@@ -41,7 +44,10 @@ export default function RootLayout({
       <body
         className={`${hindSiliguri.variable} ${inter.variable} font-bengali antialiased`}
       >
+        <SiteHeader />
         {children}
+        <SiteFooter />
+        <FloatingWhatsApp />
       </body>
     </html>
   );
