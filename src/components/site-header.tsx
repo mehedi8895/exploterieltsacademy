@@ -46,7 +46,7 @@ export function SiteHeader() {
   };
 
   return (
-    <header className="relative z-50 w-full">
+    <header className="contents">
       <div className="hidden bg-brand-navy text-white md:block">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-2.5 text-xs lg:px-8">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -70,7 +70,7 @@ export function SiteHeader() {
         </div>
       </div>
 
-      <div className="sticky top-0 border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-xl">
+      <div className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 shadow-sm backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
           <Link href="/" onClick={closeMenu} className="group flex min-w-0 items-center gap-3">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-navy text-lg font-bold text-white shadow-md shadow-brand-navy/15">
